@@ -1,0 +1,15 @@
+PS C:\Users\kkyos\OneDrive\Desktop\git_challenge> git log
+commit 26f8663a274b0a118df123fd1ecf3e421684a4a4 (HEAD -> main)
+Author: y0417ks1231-a11y <y0417.ks1231@gmail.com>
+Date:   Mon Dec 28 10:00:41 2026 +0900
+
+    ２回目のコミット
+
+commit 3f9a7a49955236e88c37c9eaaad3a58a2cf6be1b
+Author: y0417ks1231-a11y <y0417.ks1231@gmail.com>
+Date:   Mon Dec 28 09:46:11 2026 +0900
+
+    1回目のコミット
+PS C:\Users\kkyos\OneDrive\Desktop\git_challenge>
+ 26f8663 (HEAD -> main) ２回目のコミット
+* 3f9a7a4 1回目のコミット
